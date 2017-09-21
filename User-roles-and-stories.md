@@ -36,8 +36,8 @@ This document is divided into two systems:
 * I as a TA would like to assign study points
 
 ### Student
-* I as a student would like it to be join/enter into
-* I as an app developer would like to update my profile
+* I as a student would like it to be join/enter into groups/classes
+* I as a student developer would like to update my profile
 
 ## User stories for exercise system
 
