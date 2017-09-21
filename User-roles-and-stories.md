@@ -25,11 +25,19 @@ This document is divided into two systems:
 ### App developer
 * I as an app developer would like to get a list of students in a class
 * I as an app developer would like to get a list of which classes exist
+* I as an app developer would like to verify user name/handle and password (session based)
+* I as an app developer would like to update the profile of an app user
+* I as an app developer would like to tag users
+  - Tags include user roles and personal/custom labels
+* I as an app developer would like to app-specific tags that only I/my app can change
+  - I can read other tags, not change them
 
 ### TA
+* I as a TA would like to assign study points
 
 ### Student
 * I as a student would like it to be join/enter into
+* I as an app developer would like to update my profile
 
 ## User stories for exercise system
 
@@ -42,3 +50,5 @@ This document is divided into two systems:
 
 ### App developer
 * I as an app developer I would like to submit assignments
+
+### Student
