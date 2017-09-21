@@ -1,0 +1,44 @@
+# User roles and stories
+
+Note: We will never become an integrated part of the systems at cphbusiness. 
+Thus, we should make it as simple as possible to use and - at least for now -
+avoid spending time on integration.
+
+This document is divided into two systems: 
+
+* A core system of users and
+* A system for collecting and evaluating exercises and their assignments
+
+## User roles
+* Teacher
+* App developer
+* TA
+* Student
+
+## User stories for user/class system
+
+### Teacher
+* I as a teacher would like it to be easy to make new groups
+* I as a teacher would like it to be easy to make new classes
+* I as a teacher would like to mark a student as inactive (!)
+
+### App developer
+* I as an app developer would like to get a list of students in a class
+* I as an app developer would like to get a list of which classes exist
+
+### TA
+
+### Student
+* I as a student would like it to be join/enter into
+
+## User stories for exercise system
+
+### Teacher
+* I as a teacher would like it to be easy to make new exercises
+* I as a teacher would like it to be easy to make new assignments
+* I as a teacher would like to group assignments
+* I as a teacher would like to tag exercises
+* I as a teacher would like to fetch information/activity about a student
+
+### App developer
+* I as an app developer I would like to submit assignments
